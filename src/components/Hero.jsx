@@ -1,11 +1,11 @@
 import React from 'react';
-import { Github, Linkedin, Mail, ArrowDown, Download } from 'lucide-react';
+import { Github, Linkedin, Mail, ArrowDown } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const Hero = () => {
   const socialLinks = [
     { icon: Github, href: 'https://github.com/Hilton14-g', label: 'GitHub' },
-    { icon: Linkedin, href: '#', label: 'LinkedIn' }, // Agrega tu LinkedIn aquí
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/hilton-rivas-garcia-788620314/', label: 'LinkedIn' },
     { icon: Mail, href: 'mailto:rivasgarciahilton@gmail.com', label: 'Email' },
   ];
 
@@ -76,58 +76,7 @@ const Hero = () => {
           >
             Ver Proyectos
           </button>
-          <button 
-            onClick={() => {
-              // Crear y descargar CV
-              const cvContent = `
-HILTON JURITH RIVAS GARCIA
-Desarrollador Full Stack
-📍 Tumbes, Zarumilla - Perú
-📧 rivasgarciahilton@gmail.com
-📱 +51 983 835 445
-
-PERFIL PROFESIONAL
-Desarrollador Full Stack especializado en crear aplicaciones web completas y soluciones robustas con las tecnologías más modernas del mercado.
-
-SKILLS TÉCNICAS
-• Frontend: React, Angular, HTML/CSS, JavaScript, TypeScript
-• Backend: Java, Spring Boot, NestJS, Python, C#
-• Bases de Datos: PostgreSQL, MySQL, MongoDB, Redis, SQL Server
-• Herramientas: Git, Docker, CI/CD, Agile, Testing
-
-PROYECTOS DESTACADOS
-• 7 proyectos de Python completos (Juegos, utilidades, herramientas)
-• Aplicaciones web full-stack con React y Spring Boot
-• Sistemas de bases de datos optimizados
-• APIs RESTful y microservicios
-
-EDUCACIÓN
-• Formación autodidacta en desarrollo web y programación
-• Especialización en tecnologías modernas de desarrollo
-
-CONTACTO
-📧 rivasgarciahilton@gmail.com
-📱 +51 983 835 445
-📍 Tumbes, Zarumilla - Perú
-🔗 GitHub: github.com/Hilton14-g
-              `;
-              
-              const blob = new Blob([cvContent], { type: 'text/plain' });
-              const url = window.URL.createObjectURL(blob);
-              const a = document.createElement('a');
-              a.href = url;
-              a.download = 'CV_Hilton_Rivas_Garcia.txt';
-              document.body.appendChild(a);
-              a.click();
-              document.body.removeChild(a);
-              window.URL.revokeObjectURL(url);
-            }}
-            className="px-8 py-4 bg-white dark:bg-gray-800 text-gray-900 dark:text-white border-2 border-gray-300 dark:border-gray-600 rounded-lg font-semibold hover:shadow-lg transform hover:-translate-y-1 transition-all duration-200 flex items-center justify-center gap-2"
-          >
-            <Download className="w-5 h-5" />
-            Descargar CV
-          </button>
-        </motion.div>
+          </motion.div>
 
         <motion.div
           variants={itemVariants}
@@ -139,6 +88,8 @@ CONTACTO
               <motion.a
                 key={social.label}
                 href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="p-3 bg-gray-100 dark:bg-gray-800 rounded-full text-gray-700 dark:text-gray-300 hover:bg-primary-100 dark:hover:bg-primary-900 hover:text-primary-600 dark:hover:text-primary-400 transition-all duration-200"
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}

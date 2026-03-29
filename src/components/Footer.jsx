@@ -1,13 +1,13 @@
 import React from 'react';
-import { Github, Linkedin, Mail, Heart } from 'lucide-react';
+import { Github, Linkedin, Mail, Phone, Heart } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
   
   const socialLinks = [
-    { icon: Github, href: '#', label: 'GitHub' },
-    { icon: Linkedin, href: '#', label: 'LinkedIn' },
-    { icon: Mail, href: '#', label: 'Email' },
+    { icon: Github, href: 'https://github.com/Hilton14-g', label: 'GitHub' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/hilton-rivas-garcia-788620314/', label: 'LinkedIn' },
+    { icon: Phone, href: 'https://wa.me/51983836445', label: 'WhatsApp' },
   ];
 
   const quickLinks = [
@@ -36,6 +36,8 @@ const Footer = () => {
                   <a
                     key={social.label}
                     href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary-600 transition-colors duration-200"
                     aria-label={social.label}
                   >

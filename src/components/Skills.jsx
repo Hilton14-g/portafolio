@@ -35,8 +35,6 @@ const Skills = () => {
       skills: [
         { name: 'PostgreSQL', level: 85 },
         { name: 'MySQL', level: 90 },
-        { name: 'MongoDB', level: 78 },
-        { name: 'Redis', level: 70 },
         { name: 'SQL Server', level: 75 }
       ]
     },
@@ -48,8 +46,7 @@ const Skills = () => {
         { name: 'Java', level: 85 },
         { name: 'Python', level: 80 },
         { name: 'C#', level: 75 },
-        { name: 'JavaScript', level: 92 },
-        { name: 'Go', level: 70 }
+        { name: 'JavaScript', level: 92 }
       ]
     },
     {
@@ -70,8 +67,6 @@ const Skills = () => {
       color: 'from-pink-500 to-rose-500',
       skills: [
         { name: 'Git', level: 90 },
-        { name: 'Docker', level: 78 },
-        { name: 'CI/CD', level: 82 },
         { name: 'Agile', level: 85 },
         { name: 'Testing', level: 80 }
       ]
@@ -179,7 +174,7 @@ const Skills = () => {
           className="mt-16 text-center"
         >
           <div className="inline-flex flex-wrap gap-3 justify-center">
-            {['React', 'Angular', 'Java', 'Spring Boot', 'PostgreSQL', 'MySQL', 'NestJS', 'Python', 'C#', 'Go', 'TypeScript', 'Git', 'Docker'].map((tech) => (
+            {['React', 'Angular', 'Java', 'Spring Boot', 'PostgreSQL', 'MySQL', 'NestJS', 'Python', 'C#', 'TypeScript', 'Git'].map((tech) => (
               <span
                 key={tech}
                 className="px-4 py-2 bg-primary-100 dark:bg-primary-900 text-primary-800 dark:text-primary-200 rounded-full text-sm font-medium hover:bg-primary-200 dark:hover:bg-primary-800 transition-colors"
